@@ -19,6 +19,16 @@ llm-wiki/
 ├── CLAUDE.md          # 이 파일 - Claude Code용 스키마 및 규칙 정의
 ├── index.md           # 위키 페이지 카탈로그 (LLM이 관리)
 ├── log.md             # 작업 기록 로그 (LLM이 추가만 함)
+├── .opencode/
+│   └── commands/      # OpenCode 슬래시 커맨드
+│       ├── ingest.md  # /ingest — 소스 → 위키 변환
+│       ├── query.md   # /query  — 위키 검색
+│       └── lint.md    # /lint   — 품질 점검
+├── scripts/           # Python 헬퍼 스크립트
+│   ├── config.yaml    # Python 경로 등 설정
+│   ├── ingest.py
+│   ├── query.py
+│   └── lint.py
 ├── sources/           # 원본 소스 (불변 - LLM은 읽기만)
 │   ├── attachments/   # 소스 문서 이미지 (Obsidian 자동 저장)
 │   └── .gitkeep
