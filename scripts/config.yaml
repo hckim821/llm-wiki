@@ -1,5 +1,15 @@
 # LLM Wiki 스크립트 설정
+
 python:
   # Python 실행 경로 — 환경에 맞게 변경
   # 예: python, python3, /usr/bin/python3, C:/Python311/python.exe
   executable: python3
+
+confluence:
+  # 사용자가 입력하는 원본 도메인
+  original_domain: confluence.samsungds.net
+  # API 호출에 사용할 사내 미러 도메인 (https:// 제외, 경로는 동일)
+  mirror_domain: confluence-mirror
+  # Confluence 계정 정보
+  username: ""
+  password: ""  # 비밀번호 또는 API 토큰

@@ -20,12 +20,18 @@ llm-wiki/
 ├── index.md           # 위키 페이지 카탈로그 (LLM이 관리)
 ├── log.md             # 작업 기록 로그 (LLM이 추가만 함)
 ├── .opencode/
-│   └── commands/      # OpenCode 슬래시 커맨드
-│       ├── ingest.md  # /ingest — 소스 → 위키 변환
-│       ├── query.md   # /query  — 위키 검색
-│       └── lint.md    # /lint   — 품질 점검
-├── scripts/           # Python 헬퍼 스크립트
-│   ├── config.yaml    # Python 경로 등 설정
+│   └── commands/               # OpenCode 슬래시 커맨드
+│       ├── ingest.md           # /ingest            — 소스 → 위키 변환
+│       ├── query.md            # /query             — 위키 검색
+│       ├── lint.md             # /lint              — 품질 점검
+│       ├── confluence-page.md  # /confluence-page   — 컨플루언스 단일 페이지 변환
+│       └── confluence-tree.md  # /confluence-tree   — 컨플루언스 페이지 트리 변환
+├── scripts/                    # Python 헬퍼 스크립트
+│   ├── config.yaml             # Python 경로 및 Confluence 설정
+│   ├── requirements.txt        # Python 패키지 의존성
+│   ├── confluence_utils.py     # Confluence API 공통 유틸리티
+│   ├── confluence_page.py      # 단일 페이지 변환
+│   ├── confluence_tree.py      # 페이지 트리 변환
 │   ├── ingest.py
 │   ├── query.py
 │   └── lint.py
