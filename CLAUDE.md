@@ -15,7 +15,8 @@
 
 ```
 llm-wiki/
-├── CLAUDE.md          # 이 파일 - 스키마 및 규칙 정의
+├── AGENTS.md          # OpenCode용 스키마 및 규칙 정의
+├── CLAUDE.md          # 이 파일 - Claude Code용 스키마 및 규칙 정의
 ├── index.md           # 위키 페이지 카탈로그 (LLM이 관리)
 ├── log.md             # 작업 기록 로그 (LLM이 추가만 함)
 ├── sources/           # 원본 소스 (불변 - LLM은 읽기만)
