@@ -20,6 +20,7 @@ llm-wiki/
 ├── index.md           # 위키 페이지 카탈로그 (LLM이 관리)
 ├── log.md             # 작업 기록 로그 (LLM이 추가만 함)
 ├── sources/           # 원본 소스 (불변 - LLM은 읽기만)
+│   ├── attachments/   # 소스 문서 이미지 (Obsidian 자동 저장)
 │   └── .gitkeep
 └── wiki/              # LLM이 관리하는 위키 페이지들
     ├── overview.md    # 전체 지식 베이스 개요
